@@ -1,4 +1,4 @@
-# HTTP Client
+# JetBrains HTTP Client
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -68,70 +68,89 @@ HTTP Client is JetBrains' built-in tool for creating, editing, and executing HTT
 
 **Areas:** API Testing · Clients · Developer Tools · HTTP Client · IDE Extension · IntelliJ · JetBrains · REST Client
 
-## HTTP Client on APIs.io
+## JetBrains HTTP Client on APIs.io
 
-Everything profiled for HTTP Client is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/http-client/](https://apis.io/providers/http-client/)** — or go straight to one of the APIs or properties below.
+Everything profiled for JetBrains HTTP Client is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/http-client/](https://apis.io/providers/http-client/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
 - [HTTP Client](https://apis.io/apis/http-client/http-client/) — JetBrains HTTP Client lets developers compose, edit, and execute HTTP, gRPC, WebSocket, and GraphQL requests directly within IntelliJ-based IDEs using .http…
+- [JetBrains HTTP Client API](https://apis.io/apis/http-client/http-client-api/) — JetBrains HTTP Client API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-10); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
+#### JSON Schema (1)
 
-GraphQL schemas.
+The data models the API reads and writes.
 
-- [Moved to /providers/http-client/](https://apis.io/graphqls/http-client/http-client-graphql/)
+- [PostApiUploadRequest](https://apis.io/schemas/http-client/http-client-post-api-upload-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Http Client Context](https://apis.io/jsonld/http-client/http-client-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [JetBrains HTTP Client API Rules](https://apis.io/rules/http-client/http-client-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Http Client Domain Security](https://apis.io/security/http-client/http-client-domain-security/)
-- [Http Client Vulnerability Disclosure](https://apis.io/security/http-client/http-client-vulnerability-disclosure/)
+- [JetBrains HTTP Client Domain Security](https://apis.io/security/http-client/http-client-domain-security/)
+- [JetBrains HTTP Client Vulnerability Disclosure](https://apis.io/security/http-client/http-client-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Http Client Plans Pricing](https://apis.io/plans/http-client/http-client-plans-pricing/)
+- [JetBrains HTTP Client Plans Pricing](https://apis.io/plans/http-client/http-client-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Http Client Rate Limits](https://apis.io/rate-limits/http-client/http-client-rate-limits/)
+- [JetBrains HTTP Client Rate Limits](https://apis.io/rate-limits/http-client/http-client-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Http Client Finops](https://apis.io/finops/http-client/http-client-finops/)
+- [JetBrains HTTP Client Finops](https://apis.io/finops/http-client/http-client-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.jetbrains.com/help/idea/http-client-in-product-code-editor.html)
+- [Website](https://www.jetbrains.com)
 - [Documentation](https://www.jetbrains.com/help/idea/http-client-in-product-code-editor.html)
+- [Getting started](https://www.jetbrains.com/youtrack/features/onboarding_pack.html)
+- [Sign up](https://www.jetbrains.com/teamcity/signup/cloud-enterprise/)
+- [Support](https://www.jetbrains.com/help/)
 - [Blog](https://blog.jetbrains.com/idea/feed/)
+- [Security](https://blog.jetbrains.com/security/)
+- [Privacy policy](https://www.jetbrains.com/privacy-security/)
 - [GitHub](https://github.com/JetBrains)
+- [Status](https://status.jetbrains.com/)
 
 ## API Evangelist rating
 
-**Kin Score 12.9** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 14.0** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
 **Agent readiness 0.6** — human-only
 
@@ -156,6 +175,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
 
@@ -165,7 +191,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for HTTP Client: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for JetBrains HTTP Client: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
